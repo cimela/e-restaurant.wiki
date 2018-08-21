@@ -9,8 +9,11 @@ This page will provide some common rules which applied in:
 ## Branch
 - Branch name pattern: 
   + Main product branch: eR-Main
-  + For backup version: eR-P-Version (which will be patched when the product is stable) E.g. eR-P-1.0
-  + For making feature: eR-D-<feature code>-<feature name>. E.g. eR-D-UserMgmt
+  + For backup version: eR-P-\<Version\> (which will be patched when the product is released) E.g. eR-P-1.0
+  + For making feature: 
+    * Front End: eR-D-FE\<feature code\>-\<feature name\>. E.g. eR-D-FE001-UserMgmt
+    * Main Front End: eR-FrontEnd
+    * Feature: eR-D-\<feature code\>-\<feature name\>. E.g. eR-D-001-UserMgmt
   + Fix fix issue: eR-E-\<issue code\> (\<small description\>). E.g. eR-E-4411
 
 ## Code & Commit Description 

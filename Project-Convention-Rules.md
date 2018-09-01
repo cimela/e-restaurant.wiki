@@ -1,14 +1,14 @@
 # Overview
 This page will provide some common rules which applied in:
 - Branch
-- Code & Commit Description
+- Code & Commit Description
 - Documents
 - Email 
 
 # Details
 ## Branch
 - Branch name pattern: 
-  + Main product branch: eR-Main
+  + Main product branch: master
   + For backup version: eR-P-\<Version\> (which will be patched when the product is released) E.g. eR-P-1.0
   + For making feature: 
     * Front End: eR-D-FE\<feature code\>-\<feature name\>. E.g. eR-D-FE001-UserMgmt

@@ -16,7 +16,8 @@ This page will provide some common rules which applied in:
     * Feature: eR-D-\<feature code\>-\<feature name\>. E.g. eR-D-001-UserMgmt
   + Fix fix issue: eR-E-\<issue code\> (\<small description\>). E.g. eR-E-4411
 
-This is the example of committing code via branchs
+This is the example of committing code via branch
+
 ![Git Workflow](https://drive.google.com/uc?export=view&id=127-XUrMcW_Nw9EqJokRVMucSQJncsoKp)
 
 ## Code & Commit Description 

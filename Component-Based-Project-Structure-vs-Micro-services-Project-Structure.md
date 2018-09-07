@@ -17,6 +17,11 @@ This structure is suitable for large size or performance optimized project:
 This is the example of component based project with 2 components User Management and Authentication.
 ![Component Based Project Structure](https://drive.google.com/uc?export=view&id=1jJDhzFQluWnLoJ3ESBxFAyynoCblErZl)
 
+There are some main points in this project structure:
+1. Normal component contains three sub-projects, **shared** - includes the common models and interfaces, **service** - includes the main business logic and database process and **webapp* - contains the REST API definitions and build service request.
+2. **service** and **webapp** depends on shared and do not depend on each other.
+3. Main web application will consumes both **service** and **webapp** of all necessary components.
+
 ## Micro-services Project
 
 

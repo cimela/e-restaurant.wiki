@@ -27,7 +27,7 @@ There are some main points in this project structure:
 
 # Workflow
 ## Component Based Project
-![Component Based Workflow](https://drive.google.com/uc?export=view&id=1HeyoLcruhUx9vG_KDtheIUXoXnYBDcCm)
+![Component Based Workflow](https://drive.google.com/uc?export=view&id=1vH-L0nIJDyLCp9P75xePxKBt4Odw8px7)
 
 ## Micro-services Project
 

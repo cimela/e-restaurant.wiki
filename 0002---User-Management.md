@@ -1,4 +1,10 @@
-# Table of Content
+Table of Contents
+=================
+
+  * [REST APIs](#rest-apis)
+  * [Details](#details)
+    * [Get all users](#get-all-users)
+    * [Register a New User](#register-a-new-user)
 
 # REST APIs
 | #   | HTTP   | REST API              | Description                   |
@@ -37,7 +43,7 @@ N/A
 }
 ```
 
-## Register New User
+## Register a New User
 ### Information
 |                      |                                    |
 | -------------------- | ---------------------------------- |

@@ -33,13 +33,13 @@ N/A
 ### Response Body
 ```elixir
 {
-  "success":true,
+  "total":-1,
   "data":[
     {
       "username":"cimela",
       "firstName":"Quyen",
-      "lastName":"Phan",
-      "email":null
+      "lastName":"Quyen",
+      "email":"quyen.it1423@gmail.com"
     }
   ]
 }
@@ -69,12 +69,8 @@ N/A
 ### Response Body
 ```elixir
 {
-  "success":true,
-  "data":
-  {
-    "messageCode":"user.insert.success",
-    "params":["5b99070d391b1ca48057f5c2"]
-  }
+  "messageCode":"user.insert.success",
+  "params":["5b99070d391b1ca48057f5c2"]
 }
 ```
 
@@ -102,11 +98,7 @@ N/A
 ### Response Body
 ```elixir
 {
-  "success":true,
-  "data":
-  {
-    "messageCode":"user.update.success",
-    "params":["5b99070d391b1ca48057f5c2"]
-  }
+  "messageCode":"user.update.success",
+  "params":["5b99070d391b1ca48057f5c2"]
 }
 ```
